@@ -1,0 +1,13 @@
+{
+  "name": "ai-image-generator",
+  "private": true,
+  "scripts": {
+    "frontend": "cd frontend && npm run dev",
+    "backend": "cd backend && node server.js",
+    "dev": "concurrently \"npm run backend\" \"npm run frontend\""
+  },
+  "dependencies": {
+    "concurrently": "^8.2.2",
+    "node-fetch": "^3.3.2"
+  }
+}
